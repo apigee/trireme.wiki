@@ -1,3 +1,3 @@
-Welcome to the trireme wiki!
+#Welcome to the trireme wiki!
 
-Trireme FAQ:
+##Trireme FAQ:
